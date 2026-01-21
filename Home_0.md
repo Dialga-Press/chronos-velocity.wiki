@@ -1,15 +1,18 @@
-#  Home (Welcome to the Archives)
-# ⏳ Welcome to Chronos Velocity
-## "We aren't going to a place. We are going to a time."
-### Chronos Velocity is an open-source, interactive narrative engine. It is a text-adventure that adapts to who you are—your profession, your origin, and your choices.
-### But more than that, it is a project built on Stealth Education. We believe the best way to learn history isn't to read a textbook; it's to stand in the middle of a city three days before it burns down.
-## 🎯 The Philosophy
-### We draw inspiration from:
-### TP-BON / Doraemon: The joy of historical tourism and saving the forgotten.
-### Top Gear / The Grand Tour: The love of machinery, travel, and specific, raw details.
-### Steins;Gate: The consequences of meddling with time.
-We don't lecture. We immerse. You won't just learn that Hampi fell; you will smell the smoke and see the diamonds in the bazaar.
-## 🔗 Quick Links
-### [Play Volume 1](https://www.google.com/url?sa=E&q=https%3A%2F%2Fdialga-press.github.io%2Fchronos-velocity%2F)
-### [Join the Discord] (Coming Soon)
-### [Report a Temporal Anomaly (Bug)](https://www.google.com/url?sa=E&q=https%3A%2F%2Fgithub.com%2FDialga-Press%2Fchronos-velocity%2Fissues)
+# The Roadmap (The Three Eras)
+Our narrative trajectory is planned in three distinct phases of evolution.
+---
+## 🏛️ Era 1: The Timeline (Current Phase)
+### Focus: Our Reality, Past Tense.
+### We explore the known history of humankind. We visit the peaks of civilization and the depths of tragedy.
+### Activities: Grand parties, witnessing historical events, and the "Ash & Vapor" Protocol (claiming artifacts that history records as lost).
+### Examples: The Fall of Hampi, The Titanic Sinking, The Library of Alexandria.
+## 🔀 Era 2: The Divergence (Alt-History)
+### Focus: "What If?"
+### Once we master the timeline, we begin to question it. This era explores the branching paths of history based on single points of failure or success.
+### The Concept: What if the Marathas won Panipat? What if the Library of Alexandria was saved?
+### Gameplay: Users will navigate timelines that feel familiar but are fundamentally different.
+## 🌌 Era 3: The Kaleidoscope (Dimensional Bleed)
+### Focus: Alternate Physics & Reality.
+### Note: We approach this with caution. We avoid the "MCU-style" infinite multiverse where nothing matters. Our dimensions are grounded, consequential, and scientific.
+### The Concept: Exploring realities where the fundamental constants of the universe are slightly shifted.
+### Inspiration: Hard Sci-Fi concepts of parallel evolution.
