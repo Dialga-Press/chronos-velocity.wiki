@@ -1,18 +1,15 @@
-# The Roadmap (The Three Eras)
-Our narrative trajectory is planned in three distinct phases of evolution.
+# ⚜️The Protocols (Lore & Rules)⚜️
+⚔️To keep the story grounded, we follow strict rules.⚔️
 ---
-## 🏛️ Era 1: The Timeline (Current Phase)
-### Focus: Our Reality, Past Tense.
-### We explore the known history of humankind. We visit the peaks of civilization and the depths of tragedy.
-### Activities: Grand parties, witnessing historical events, and the "Ash & Vapor" Protocol (claiming artifacts that history records as lost).
-### Examples: The Fall of Hampi, The Titanic Sinking, The Library of Alexandria.
-## 🔀 Era 2: The Divergence (Alt-History)
-### Focus: "What If?"
-### Once we master the timeline, we begin to question it. This era explores the branching paths of history based on single points of failure or success.
-### The Concept: What if the Marathas won Panipat? What if the Library of Alexandria was saved?
-### Gameplay: Users will navigate timelines that feel familiar but are fundamentally different.
-## 🌌 Era 3: The Kaleidoscope (Dimensional Bleed)
-### Focus: Alternate Physics & Reality.
-### Note: We approach this with caution. We avoid the "MCU-style" infinite multiverse where nothing matters. Our dimensions are grounded, consequential, and scientific.
-### The Concept: Exploring realities where the fundamental constants of the universe are slightly shifted.
-### Inspiration: Hard Sci-Fi concepts of parallel evolution.
+## 1. Protocol: Ash & Vapor
+### The Golden Rule of Looting: You can only take what is already dead.
+### Allowed: Stealing a painting from a castle 5 minutes before it burns down. Stealing a car from a ship destined to sink.
+### Banned: Stealing the Mona Lisa today. Stealing money from a bank vault that was never robbed.
+### Why: If history records an item as "Destroyed," taking it changes nothing in the timeline. It effectively vanished. We just change where it vanished to.
+## 2. The Bio-Metric Key
+### Time travel places immense strain on the biological frame. The device (SMYLNYX) requires calibration based on:
+### Age: Determines stamina and recovery.
+### Origin: Determines cultural/linguistic subroutines.
+### Physique: Determines spatial displacement bubbles.
+## 3. The Null Future
+### We cannot travel to the Future. The Future is unrendered code. Attempting to jump forward results in a Null Pointer Exception. We can only move backward (Read-Only/Edit access) or return to Present (Real-Time).
